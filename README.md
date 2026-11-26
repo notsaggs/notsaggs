@@ -32,7 +32,6 @@
 <a href="https://github.com/notsagxyz" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notsagxyz&theme=dark&show_icons=true" alt="Top Languages" /></a>
 
 
- </p> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
 
 
 
