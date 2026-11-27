@@ -29,7 +29,7 @@
   
 <b>My GitHub Stats ⏾</b>
 
-<a href="https://github.com/notsagxyz" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notsagxyz&theme=dark&show_icons=true" alt="Top Languages" /></a>
+<a href="https://github.com/notsagxyz" align="left"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=notsagxyz&langs_count=5&theme=dark_github" alt="Top Languages" /></a>
 
 
 
