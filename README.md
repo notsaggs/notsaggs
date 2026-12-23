@@ -13,7 +13,7 @@
 
 <br>
 
-<a href="https://dailyswing.lol"><img src="assets/dailyswing.webp" width="100%" alt="Dailyswing: a character in a red number 7 shirt swinging from a balloon over a town that floats on clouds"></a>
+<a href="https://dailyswing.lol"><img src="assets/dailyswing.webp" width="100%" alt="Dailyswing, 4 new maps every day: a character in a red number 7 shirt swings through glowing rings, and each ring leads to a different world"></a>
 
 ### [Dailyswing](https://github.com/notsaggs/dailyswing)
 
