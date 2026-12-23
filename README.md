@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://notsaggs.github.io/"><b>notsaggs.github.io</b></a>
+  <a href="https://notsag.art/"><b>notsag.art</b></a>
 </p>
 
 <br>
@@ -19,7 +19,7 @@
 
 My newest project, and my favorite so far. A Chrome extension that lets a goblin loose on your localhost: he clicks everything, types nonsense into your forms and cuts the connection halfway through. Then you get a report with every bug he hit and how he got there.
 
-[Play with him](https://notsaggs.github.io/bugoblin/) · [Download](https://github.com/notsaggs/bugoblin/releases/latest) · JavaScript
+[Play with him](https://notsag.art/bugoblin/) · [Download](https://github.com/notsaggs/bugoblin/releases/latest) · JavaScript
 
 <br>
 
