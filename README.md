@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  I port console games to PC and Android, and I make tools and mods.<br>
+  I make games, tools and mods, and I port console games to PC and Android.<br>
   From Argentina. I speak Spanish and intermediate English.
 </p>
 
@@ -13,11 +13,21 @@
 
 <br>
 
+<a href="https://dailyswing.lol"><img src="assets/dailyswing.webp" width="100%" alt="Dailyswing: a character in a red number 7 shirt swinging from a balloon over a town that floats on clouds"></a>
+
+### [Dailyswing](https://github.com/notsaggs/dailyswing)
+
+My newest project, and my favorite so far. A daily grappling-hook race in your browser: four new maps every day, the same ones for everyone. Race other people live or chase the best time on the leaderboard. No download, no account.
+
+[Play](https://dailyswing.lol) · [Discord](https://discord.gg/9QepnaBfKx) · JavaScript
+
+<br>
+
 <a href="https://github.com/notsaggs/bugoblin"><img src="assets/bugoblin.webp" width="100%" alt="Bugoblin: a voxel goblin with a hammer smashing a button on a toy web shop"></a>
 
 ### [Bugoblin](https://github.com/notsaggs/bugoblin)
 
-My newest project, and my favorite so far. A Chrome extension that lets a goblin loose on your localhost: he clicks everything, types nonsense into your forms and cuts the connection halfway through. Then you get a report with every bug he hit and how he got there.
+A Chrome extension that lets a goblin loose on your localhost: he clicks everything, types nonsense into your forms and cuts the connection halfway through. Then you get a report with every bug he hit and how he got there.
 
 [Play with him](https://notsag.art/bugoblin/) · [Download](https://github.com/notsaggs/bugoblin/releases/latest) · JavaScript
 
