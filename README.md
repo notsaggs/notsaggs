@@ -39,7 +39,7 @@ My newest project, and my favorite so far. A Chrome extension that lets a goblin
       <a href="https://github.com/notsagxyz/Unlocked-Steam-Achievement"><img src="assets/unlocked.webp" width="100%" alt="Unlocked!: Steam achievement popups for Diamonds! and Acquire Hardware in Minecraft"></a>
       <h3><a href="https://github.com/notsagxyz/Unlocked-Steam-Achievement">Unlocked!</a></h3>
       <p>A Minecraft mod that turns advancements into Steam achievement popups, with the same slide, sound and golden glow.</p>
-      <p><a href="https://modrinth.com/mod/unlocked-steam-achievement-popups-for-minecraft">Modrinth</a> · <a href="https://www.curseforge.com/minecraft/mc-mods/unlocked-steam-achievement-popups">CurseForge</a> · Java</p>
+      <p><a href="https://www.curseforge.com/minecraft/mc-mods/unlocked-steam-achievement-popups">CurseForge</a> · Java</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/notsagxyz/Stealth-Prompter"><img src="assets/stealth.webp" width="100%" alt="Stealth Prompter: you see the script on your screen, the people on the call see nothing"></a>
